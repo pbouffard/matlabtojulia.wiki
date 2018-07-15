@@ -136,6 +136,16 @@ matlab.* [[System]] Base class for System objects
 matlab.system.* [[StringSet]] Set of valid character vector values
 matlab.system.mixin.* [[FiniteSource]] Finite source mixin class
 
+# Toolbox Distribution
+* [[matlab.addons.toolbox.packageToolbox]] Package toolbox project
+* [[matlab.addons.toolbox.toolboxVersion]] Query or modify version of toolbox
+* [[matlab.addons.toolbox.installToolbox]] Install toolbox file
+* [[matlab.addons.toolbox.uninstallToolbox]] Uninstall toolbox
+* [[matlab.addons.toolbox.installedToolboxes]] Return information about installed toolboxes
+* [[builddocsearchdb]] Build searchable documentation database
+* [[matlab.codetools.requiredFilesAndProducts]] List dependencies of MATLAB program files
+
+
 # Performance and Memory
 * [[timeit]] Measure time required to run function
 * [[tic]] Start stopwatch timer
