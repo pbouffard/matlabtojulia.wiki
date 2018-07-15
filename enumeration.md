@@ -1,0 +1,3 @@
+# `enumeration` Class enumeration members and names
+
+Julia has the [`@enum`](https://docs.julialang.org/en/latest/base/base/#Base.Enums.@enum) macro to create enumerated types. Use the Julia [`instances`](https://docs.julialang.org/en/latest/base/base/#Base.instances) function to list instances of a given type created with `@enum`, similar to MATLAB's [`enumeration`](https://www.mathworks.com/help/matlab/ref/enumeration.html).
