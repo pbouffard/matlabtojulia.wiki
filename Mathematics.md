@@ -289,7 +289,7 @@
 * [[optimset]] Create or edit optimization options structure
 
 ## Numerical Integration and Differential Equations
-See [DifferentialEquations.jl](http://docs.juliadiffeq.org/latest/)
+See [DifferentialEquations.jl](http://docs.juliadiffeq.org/latest/). In particular see the section [Translations from MATLAB/Python/R](http://docs.juliadiffeq.org/latest/solvers/ode_solve.html#Translations-from-MATLAB/Python/R-1).
 
 ### Ordinary Differential Equations
 * [[ode45]] Solve nonstiff differential equations — medium order method
