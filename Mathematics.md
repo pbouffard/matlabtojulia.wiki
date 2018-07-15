@@ -164,11 +164,9 @@
 * [[flintmax]] Largest consecutive integer in floating-point format
 * [[i]] Imaginary unit
 * [[j]] Imaginary unit
-
-### Inf Infinity
+* [[Inf]] Infinity
 * [[pi]] Ratio of circle's circumference to its diameter
-
-### NaN Not-a-Number
+* [[NaN]] Not-a-Number
 * [[isfinite]] Array elements that are finite
 * [[isinf]] Array elements that are infinite
 * [[isnan]] Array elements that are NaN
@@ -291,6 +289,7 @@
 * [[optimset]] Create or edit optimization options structure
 
 ## Numerical Integration and Differential Equations
+See [DifferentialEquations.jl](http://docs.juliadiffeq.org/latest/)
 
 ### Ordinary Differential Equations
 * [[ode45]] Solve nonstiff differential equations — medium order method
