@@ -34,6 +34,7 @@ In general when equivalent Julia 1.0 (i.e. [0.7 without deprecation warnings](ht
 * QuantEcon [MATLAB - Python - Julia Cheatsheet](https://cheatsheets.quantecon.org/)
 * Automatic [MATLAB to Julia converter](http://sciencecow.mit.edu/matlab-to-julia/) (limited in its usefulness, especially for functions in toolboxes)
 * Package for calling MATLAB in Julia through MATLAB Engine: [MATLAB.jl](https://github.com/JuliaInterop/MATLAB.jl)
+* Rosetta Code [Julia category](https://rosettacode.org/wiki/Category:Julia)
 
 ## Contributing
 
