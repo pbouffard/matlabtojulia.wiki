@@ -12,11 +12,14 @@ Mapping functions described in the MATLAB Advanced Software Development [documen
 
 ## Sample Class Implementations
 * [[classdef]] Class definition keywords
-Class Definition
-Class File Organization
+
+## Class Definition
+
+### Class File Organization
 * [[classdef]] Class definition keywords
 * [[import]] Add package or class to current import list
-Properties
+
+### Properties
 * [[properties]] Class property names
 * [[isprop]] Determine if property of object
 * [[mustBeFinite]] Validate that value is finite or issue error
