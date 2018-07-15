@@ -135,3 +135,55 @@ Create System Objects
 matlab.* [[System]] Base class for System objects
 matlab.system.* [[StringSet]] Set of valid character vector values
 matlab.system.mixin.* [[FiniteSource]] Finite source mixin class
+
+# Performance and Memory
+* `timeit` Measure time required to run function
+* `tic` Start stopwatch timer
+* `toc` Read elapsed time from stopwatch
+* `cputime` Elapsed CPU time
+* `profile` Profile execution time for functions
+* `bench` MATLAB benchmark
+* `memory` Display memory information
+* `inmem` Names of functions, MEX-files, classes in memory
+* `pack` Consolidate workspace memory
+* `memoize` Add memoization semantics to function handle
+* `MemoizedFunction` Call memoized function and cache results
+* `clearAllMemoizedCaches` Clear caches for all MemoizedFunction objects
+
+# System Commands
+* `clipboard` Copy and paste text to and from system clipboard
+* `computer` Information about computer on which MATLAB is running
+* `system` Execute operating system command and return output
+* `dos` Execute DOS command and return output
+* `unix` Execute UNIX command and return output
+* `getenv` Environment variable
+* `setenv` Set environment variable
+* `perl` Call Perl script using operating system executable
+* `winqueryreg` Item from Windows registry
+* `commandhistory` Open Command History window, or select it if already open
+* `commandwindow` Open Command Window, or select it if already open
+* `filebrowser` Open Current Folder browser, or select it if already open
+* `workspace` Open Workspace browser to manage workspace
+* `matlab.io.saveVariablesToScript` Save workspace variables to MATLAB script
+* `getpref` Get custom preference value
+* `setpref` Set custom preference value
+* `addpref` Add custom preference
+* `rmpref` Remove custom preference
+* `ispref` Determine if custom preference exists
+* `matlab.addons.installedAddons` Get list of installed add-ons
+* `matlab.addons.isAddonEnabled` Determine if add-on is enabled
+* `matlab.addons.enableAddon` Enable installed add-on
+* `matlab.addons.disableAddon` Disable installed add-on
+* `settings` Access the SettingsGroup root object
+* `Setting` Setting object
+* `SettingsGroup` Group of settings and subgroup objects
+* `clearTemporaryValue` Clear the temporary value for a setting
+* `clearPersonalValue` Clear the personal value for a setting
+* `hasTemporaryValue` Determine whether the setting has a temporary value set
+* `hasPersonalValue` Determine whether the setting has a personal value set
+* `hasFactoryValue` Determine whether the setting has a factory value set
+* `matlab.appdesigner` App Designer settings, including canvas editor and component browser settings
+* `matlab.editor` Editor settings, including language, backup, and display settings
+* `matlab.fonts` Code font settings
+* `matlab.general` General settings including matfile settings
+* `matlab.keyboard` Keyboard settings including suggestions and completions settings
