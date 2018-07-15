@@ -1,6 +1,8 @@
 # MATLAB to Julia
 
-You may want to just **Jump to the [[Index]]**.
+You may want to just:
+* Jump to the [[Index]]
+* View the companion [Jupyter notebook](https://github.com/pbouffard/matlabtojulia/blob/master/MATLAB%20to%20Julia%20Examples.ipynb)
 
 ***
 
