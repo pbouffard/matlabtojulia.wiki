@@ -28,8 +28,8 @@ The most recent MATLAB documentation (currently R2018a) is implied as the 'sourc
 In general when equivalent Julia 1.0 (i.e. [0.7 without deprecation warnings](https://discourse.julialang.org/t/what-is-julia-0-7-how-does-it-relate-to-1-0/9994)) functionality exists this is what will be linked to, but in cases where this does not exist but an earlier version, e.g. 0.6, has the functionality the latter will be linked to.
 
 ## Related Resources
-
-* Julia documentation [noteworthy differences from MATLAB](https://docs.julialang.org/en/latest/manual/noteworthy-differences/#Noteworthy-differences-from-MATLAB-1)
+* Julia [documentation](https://docs.julialang.org/en/latest/), a.k.a. the Julia manual.
+    * [noteworthy differences from MATLAB](https://docs.julialang.org/en/latest/manual/noteworthy-differences/#Noteworthy-differences-from-MATLAB-1)
 * Julia [package index](https://pkg.julialang.org/)
 * QuantEcon [MATLAB - Python - Julia Cheatsheet](https://cheatsheets.quantecon.org/)
 * Automatic [MATLAB to Julia converter](http://sciencecow.mit.edu/matlab-to-julia/) (limited in its usefulness, especially for functions in toolboxes)
