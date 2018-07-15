@@ -137,6 +137,7 @@ matlab.system.* [[StringSet]] Set of valid character vector values
 matlab.system.mixin.* [[FiniteSource]] Finite source mixin class
 
 # Toolbox Distribution
+The rough equivalent of a MATLAB toolbox in Julia is a [package](https://docs.julialang.org/en/latest/stdlib/Pkg/).
 * [[matlab.addons.toolbox.packageToolbox]] Package toolbox project
 * [[matlab.addons.toolbox.toolboxVersion]] Query or modify version of toolbox
 * [[matlab.addons.toolbox.installToolbox]] Install toolbox file
