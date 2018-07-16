@@ -11,7 +11,7 @@ The purpose of this wiki is to have a place to capture information that could be
 * For a given MATLAB or MATLAB toolbox command/function/construct what are the closest Julia equivalents?
 * For a given MATLAB toolbox, what Julia packages provide similar functionality?
 
-The organization mirrors that of the MATLAB product line; that is, the core MATLAB language features are together in the [[MATLAB]] section which if complete would map everything found in the core MATLAB [documentation](https://www.mathworks.com/help/matlab/index.html) to Julia equivalents, while another section on the [[Control System Toolbox]], for instance, would map functionality documented in its [toolbox documentation page](https://www.mathworks.com/help/control/index.html) to Julia equivalents.
+The organization mirrors that of [the MATLAB on-line documentation](https://www.mathworks.com/help/matlab/); that is, the core MATLAB language features are together in the [[MATLAB]] section which if complete would map everything found in the core MATLAB [documentation](https://www.mathworks.com/help/matlab/index.html) to Julia equivalents, while another section on the [[Control System Toolbox]], for instance, would map functionality documented in its [toolbox documentation page](https://www.mathworks.com/help/control/index.html) to Julia equivalents.
 
 Of course, implicitly one can use the content of the wiki to map concepts in the other direction but the focus is on migration from MATLAB to Julia.
 
