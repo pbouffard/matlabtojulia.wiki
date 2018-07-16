@@ -1,5 +1,5 @@
 # Mathematics
-Most of the below functionality described in the core MATLAB [Mathematics](https://www.mathworks.com/help/matlab/mathematics.html) documentation has equivalent, often identical, functionality (most often that not with the same syntax) described in the [Base.Mathematics](https://docs.julialang.org/en/latest/base/math/) section of the Julia manual. 
+Most of the below functionality described in the core MATLAB [Mathematics](https://www.mathworks.com/help/matlab/mathematics.html) documentation has equivalent, often identical, functionality (more often that not with the same syntax) described in the [Base.Mathematics](https://docs.julialang.org/en/latest/base/math/) section of the Julia manual. 
 
 ## Elementary Math
 
