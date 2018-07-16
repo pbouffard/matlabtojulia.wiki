@@ -473,6 +473,7 @@ See [DifferentialEquations.jl](http://docs.juliadiffeq.org/latest/). In particul
 * [[GraphPlot]] Graph plot for directed and undirected graphs
 
 ## Computational Geometry
+See the [JuliaGeometry](https://github.com/JuliaGeometry) GitHub organization.
 
 ### Triangulation Representation
 * [[triangulation]] Triangulation in 2-D or 3-D
